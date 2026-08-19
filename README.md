@@ -1,4 +1,4 @@
-# Laboratório: Bring Your Own Key (BYOK) no AWS KMS
+# Laboratório: Bring Your Own Key (BYOK) no AWS KMS - Filipe Almeida
 
 ## Objetivo
 
